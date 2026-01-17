@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contatos.css">
+</head>
+<body>
+    <header style="position: relative;">
+        <!-- Botão PT -->
+        <a href="contatos.html"
+           style="position: absolute; top: 15px; right: 20px; font-weight: bold; text-decoration: none;">
+            PT
+        </a>
+
+        <h1><a href="index-eng.html">Cars and <span id="nome-bikes">Bikes</span></a></h1>
+        <nav>
+            <ul id="menu">
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Car Resale</a></li>
+                <li><a href="lojas-eng.html">Stores</a></li>
+                <li><a href="sobre-nos-eng.html">About Us</a></li>
+                <li><a href="contatos-eng.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Do you need information about quotes?</h1>
+            <h2>Fill out the form below and get in touch with us!</h2>
+
+            <div>
+                <form action="contatos-eng.html">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="E-mail" required>
+                    <input type="number" name="phone" placeholder="Phone Number" required>
+
+                    <label for="cars">Choose a car:</label>
+                    <select name="cars" id="cars">
+                        <option value="Civic">Civic</option>
+                        <option value="Fiat Mobi">Mobi</option>
+                        <option value="Fiat Toro">Toro</option>
+                        <option value="Jeep">Jeep</option>
+                        <option value="Ferrari">Ferrari</option>
+                        <option value="Lamborghini">Lamborghini</option>
+                        <option value="Dolphin">Dolphin</option>
+                    </select>
+
+                    <textarea name="message" placeholder="Detailed request"></textarea>
+                    <button type="submit">Send</button>
+                </form>
+
+                <img src="img/contatos.png" alt="Black car image">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        2025, Cars and Bikes. All rights reserved.
+    </footer>
+</body>
+</html>
